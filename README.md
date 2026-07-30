@@ -16,8 +16,10 @@ uv sync
 ```
 
 Louper Configure
-**executable_path**
+
+**executable_path** setup
 [louper-linux-x64](https://github.com/10XGenomics/loupeR/releases/download/v1.1.5/louper-linux-x64)
+
 **Requirements:** Python ≥ 3.9, and the `louper` platform binary from 10x Genomics (see [Setup](#setup)).
 
 Dependencies are installed automatically: `anndata`, `scanpy`, `h5py`, `scipy`, `numpy`, `pandas`.
