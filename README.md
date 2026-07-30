@@ -7,11 +7,17 @@ Convert AnnData single-cell objects to 10x Genomics Loupe files for visualizatio
 </p>
 
 ## Installation
-
+Install via uv
 ```bash
-pip install loupepy
+git clone https://github.com/RyanYip-Kat/LoupePy.git
+cd LoupePy
+uv venv --python 3.12
+uv sync
 ```
 
+Louper Configure
+**executable_path**
+[louper-linux-x64](https://github.com/10XGenomics/loupeR/releases/download/v1.1.5/louper-linux-x64)
 **Requirements:** Python ≥ 3.9, and the `louper` platform binary from 10x Genomics (see [Setup](#setup)).
 
 Dependencies are installed automatically: `anndata`, `scanpy`, `h5py`, `scipy`, `numpy`, `pandas`.
