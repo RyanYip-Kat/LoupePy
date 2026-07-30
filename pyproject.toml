@@ -38,7 +38,7 @@ dependencies = [
     "scipy>=1.10",
     "pandas>=1.5",
     "pyarrow>=10.0",
-    "scanpy>=1.9",
+    "scanpy>=1.10",
 ]
 
 [project.optional-dependencies]
