@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(/tmp/loupepy_venv/bin/python -m pytest tests/test_util.py::TestSelectAssay::test_returns_assay_for_valid_adata -v --tb=long)"
+    ]
+  }
+}

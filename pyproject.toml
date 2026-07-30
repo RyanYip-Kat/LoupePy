@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loupepy"
+version = "0.1.0"
+description = "Convert AnnData objects to 10x Genomics Loupe files"
+readme = "README.md"
+license = { text = "10x EULA" }
+requires-python = ">=3.9"
+authors = [
+    { name = "loupepy contributors" },
+]
+keywords = [
+    "single-cell",
+    "10x-genomics",
+    "loupe",
+    "anndata",
+    "scanpy",
+    "bioinformatics",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "anndata>=0.10",
+    "h5py>=3.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=1.5",
+    "pyarrow>=10.0",
+    "scanpy>=1.9",
+]
+
+[project.optional-dependencies]
+bpcells = ["dask[array]", "zarr"]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+    "scanpy>=1.10",
+]
+all = [
+    "loupepy[bpcells,dev]",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
