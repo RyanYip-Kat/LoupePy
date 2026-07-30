@@ -40,6 +40,11 @@ loupepy.create_loupe_from_anndata(adata, output_name="pbmc3k")
 
 Open the `.cloupe` file in [Loupe Browser](https://www.10xgenomics.com/products/loupe-browser) to interactively explore clusters, gene expression, and projections.
 
+## Example Usage
+```bash
+uv run python convert.py
+```
+
 ## Setup
 
 The `louper` executable performs the final conversion from an intermediate HDF5 file to `.cloupe`. It is a platform-specific binary provided by 10x Genomics.
